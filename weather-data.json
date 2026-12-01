@@ -1,6 +1,6 @@
 {
-  "temperature": -0.1,
-  "humidity": 95.0,
-  "updatedAt": "2026-12-01T08:10:57.562528Z",
+  "temperature": 0.1,
+  "humidity": 94.0,
+  "updatedAt": "2026-12-01T08:21:03.527881Z",
   "battery": 60
 }
