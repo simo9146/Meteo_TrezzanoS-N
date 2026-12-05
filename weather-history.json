@@ -1,15 +1,5 @@
 [
   {
-    "time": "2026-11-28T15:51:00.082055Z",
-    "temperature": 8.3,
-    "humidity": 72.0
-  },
-  {
-    "time": "2026-11-28T16:01:14.266646Z",
-    "temperature": 7.7,
-    "humidity": 74.0
-  },
-  {
     "time": "2026-11-28T16:10:54.402541Z",
     "temperature": 7.4,
     "humidity": 76.0
@@ -5108,5 +5098,10 @@
     "time": "2026-12-05T15:50:57.578133Z",
     "temperature": 6.3,
     "humidity": 74.0
+  },
+  {
+    "time": "2026-12-05T16:01:19.740435Z",
+    "temperature": 5.4,
+    "humidity": 77.0
   }
 ]
