@@ -127866,7 +127866,7 @@
     "time": "2026-12-05T00:00:00Z",
     "date": "2026-12-05",
     "localTime": "01:00",
-    "temperature": -2.3,
+    "temperature": -2.5,
     "humidity": 98.0,
     "samples": 5,
     "method": "mean_5_samples_2min_normalized_variable_UR_correction"
