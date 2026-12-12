@@ -137851,5 +137851,14 @@
     "humidity": 89.0,
     "samples": 5,
     "method": "mean_5_samples_2min_normalized_variable_UR_correction"
+  },
+  {
+    "time": "2026-12-12T17:40:00Z",
+    "date": "2026-12-12",
+    "localTime": "18:40",
+    "temperature": 2.6,
+    "humidity": 89.4,
+    "samples": 5,
+    "method": "mean_5_samples_2min_normalized_variable_UR_correction"
   }
 ]
