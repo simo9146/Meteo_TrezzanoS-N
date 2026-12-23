@@ -151519,7 +151519,7 @@
     "date": "2026-12-23",
     "localTime": "09:00",
     "temperature": 4.8,
-    "humidity": 97.0,
+    "humidity": 96.6,
     "samples": 5,
     "method": "mean_5_samples_2min_normalized_variable_UR_correction"
   }
