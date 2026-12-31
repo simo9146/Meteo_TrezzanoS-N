@@ -1033,8 +1033,8 @@
   },
   {
     "date": "2026-12-31",
-    "min": 1.6,
-    "minTime": "23:10",
+    "min": 1.5,
+    "minTime": "23:20",
     "max": 6.4,
     "maxTime": "14:00",
     "method": "daily_min_max_10min_already_normalized"
