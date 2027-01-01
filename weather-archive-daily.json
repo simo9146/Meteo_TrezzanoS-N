@@ -1043,8 +1043,8 @@
     "date": "2027-01-01",
     "min": -1.8,
     "minTime": "08:40",
-    "max": 4.3,
-    "maxTime": "12:10",
+    "max": 4.5,
+    "maxTime": "12:20",
     "method": "daily_min_max_10min_already_normalized"
   }
 ]
