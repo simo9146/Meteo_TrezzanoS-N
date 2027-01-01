@@ -162799,5 +162799,14 @@
     "humidity": 99.0,
     "samples": 5,
     "method": "mean_5_samples_2min_normalized_variable_UR_correction"
+  },
+  {
+    "time": "2027-01-01T02:10:00Z",
+    "date": "2027-01-01",
+    "localTime": "03:10",
+    "temperature": -0.8,
+    "humidity": 99.0,
+    "samples": 5,
+    "method": "mean_5_samples_2min_normalized_variable_UR_correction"
   }
 ]
